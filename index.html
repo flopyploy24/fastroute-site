@@ -572,9 +572,6 @@
       });
     })();
   </script>
-</body>
-</html>
-
 <section class="bg-[#0f172a] py-20 px-4">
     <div class="max-w-3xl mx-auto">
         <div class="text-center mb-16">
@@ -742,3 +739,17 @@
         </div>
     </div>
 </footer>
+  <script>
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href^="tel:"]');
+    if (!link) return;
+
+    if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18646394947/XPYRCKjW0tAdEMPQpbtF'
+      });
+    }
+  });
+</script>
+</body>
+</html>
